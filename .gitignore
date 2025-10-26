@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data
+du_lieu/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Model
+mo_hinh/*.h5
+mo_hinh/*.hdf5
+mo_hinh/*.pb
+
+# Results
+ket_qua/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TensorFlow
+*.ckpt
+checkpoint
+*.tfrecord
+*.tfevents.*
+
+# Temporary
+*.tmp
+*.bak
+*.cache
+

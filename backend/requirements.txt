@@ -1,0 +1,30 @@
+# FastAPI Backend Requirements
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.8.2
+bcrypt==4.1.1
+
+# Image Processing
+Pillow==10.1.0
+opencv-python==4.8.1.78
+
+# AI/ML
+tensorflow==2.15.0
+numpy==1.24.3
+
+# Utils
+python-dotenv==1.0.0
+aiofiles==23.2.1
+
