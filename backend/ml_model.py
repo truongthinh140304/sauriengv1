@@ -11,10 +11,7 @@ from tensorflow import keras
 from typing import Dict, Tuple
 import json
 
-# Thêm thư mục gốc vào path để import cau_hinh
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import cau_hinh as ch
-
 from config import settings
 
 

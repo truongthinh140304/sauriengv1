@@ -35,7 +35,7 @@ def chuan_bi_du_lieu():
     """Chuẩn bị dữ liệu"""
     in_tieu_de("CHUẨN BỊ DỮ LIỆU")
     print("\n🔄 Đang tạo cấu trúc thư mục và ảnh mẫu...")
-    os.system("python xu_ly_du_lieu.py")
+    os.system("python backend/xu_ly_du_lieu.py")
     print("\n✅ Hoàn thành!")
     print("\n⚠️  LƯU Ý: Ảnh mẫu chỉ để demo. Hãy thay thế bằng ảnh thật của bạn.")
     input("\nNhấn Enter để tiếp tục...")
@@ -46,6 +46,7 @@ def kiem_tra_du_lieu():
     in_tieu_de("KIỂM TRA DỮ LIỆU")
     print("\n🔄 Đang kiểm tra dữ liệu...")
     
+    sys.path.insert(0, 'backend')
     import xu_ly_du_lieu
     qld = xu_ly_du_lieu.QuanLyDuLieu()
     df = qld.kiem_tra_du_lieu()
@@ -78,7 +79,7 @@ def huan_luyen_mo_hinh():
         input("\nNhấn Enter để tiếp tục...")
         return
     
-    os.system("python huan_luyen.py")
+    os.system("python backend/huan_luyen.py")
     input("\nNhấn Enter để tiếp tục...")
 
 
@@ -86,7 +87,7 @@ def danh_gia_mo_hinh():
     """Đánh giá mô hình"""
     in_tieu_de("ĐÁNH GIÁ MÔ HÌNH")
     print("\n📊 Bắt đầu đánh giá mô hình...")
-    os.system("python danh_gia.py")
+    os.system("python backend/danh_gia.py")
     input("\nNhấn Enter để tiếp tục...")
 
 
@@ -97,7 +98,7 @@ def chay_ung_dung_web():
     print("\n📱 Ứng dụng sẽ mở tại: http://localhost:8501")
     print("\n⚠️  Nhấn Ctrl+C để dừng ứng dụng")
     input("\nNhấn Enter để bắt đầu...")
-    os.system("streamlit run app.py")
+    os.system("streamlit run backend/app.py")
 
 
 def du_doan_mot_anh():
@@ -112,7 +113,7 @@ def du_doan_mot_anh():
         return
     
     print(f"\n🔄 Đang dự đoán ảnh: {duong_dan}")
-    os.system(f'python du_doan.py "{duong_dan}"')
+    os.system(f'python backend/du_doan.py "{duong_dan}"')
     input("\nNhấn Enter để tiếp tục...")
 
 
